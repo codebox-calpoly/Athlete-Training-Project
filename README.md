@@ -10,11 +10,14 @@ Short paragraph description
 
 ### Team
 
-- [First Last](https://www.linkedin.com/) - Project Manager
-- [First Last](https://www.linkedin.com/) - Tech Lead
-- [First Last](https://www.linkedin.com/) - Tech Lead
-- [First Last](https://www.linkedin.com/) - Designer
-- [First Last](https://www.linkedin.com/) - Developer
+- [Vivaan Sinha](https://www.linkedin.com/) - Project Manager
+- [Usman Tahir](https://www.linkedin.com/in/usmantahir2023/) - Tech Lead
+- [Wieland Rodriguez](https://www.linkedin.com/) - Tech Lead
+- [Sheetal Garg](https://www.linkedin.com/) - Designer
+- [Saman Sepehr](https://www.linkedin.com/) - Developer
+- [Lorinc Heutchy](https://www.linkedin.com/) - Developer
+- [Rotanak Lim](https://www.linkedin.com/) - Developer
+- [Dhruv Jadhav](https://www.linkedin.com/) - Developer
 
 ## Contributing
 
