@@ -1,0 +1,46 @@
+name: CV CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  cv-core:
+    name: cv-core
+    runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: packages/cv-core
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v10
+
+      - name: Install Python
+        run: uv python install 3.11
+
+      - name: Install system dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg libgl1
+
+      - name: Install project dependencies
+        run: uv sync --locked
+
+      - name: Run tests
+        run: uv run --locked pytest
+
+      - name: Check linting
+        run: uv run --locked ruff check .
+
+      - name: Check formatting
+        run: uv run --locked ruff format --check .
