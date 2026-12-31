@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node.js / SvelteKit
+node_modules/
+.svelte-kit/
+dist/
+build/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Generated analysis artifacts
+outputs/
+/runs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python tooling
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local video data
+/data/
+data/raw/
+data/processed/
+
+# Downloaded model weights
+/models/
+*.pt
+*.onnx
+*.task

@@ -1,0 +1,28 @@
+[project]
+name = "cv-core"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Wieland Rodriguez", email = "wielandrod@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "mediapipe>=1.5.0",
+    "numpy>=2.4.6",
+    "opencv-contrib-python>=5.1.0.95",
+    "scipy>=1.17.1",
+]
+
+[project.scripts]
+athlete-cv = "cv_core.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]

@@ -1,14 +1,25 @@
-# Project Name
+# Athlete Tracking & Training Software
 
-Short project description
+CodeBox's monorepo for athlete video analysis and training tools.
 
-## Overview
+## Sprint 1 CV setup
 
-### Purpose
+The CV package uses Python 3.11, which uv can install during setup. [Install uv](https://docs.astral.sh/uv/getting-started/installation/)
 
-Short paragraph description
+```sh
+cd packages/cv-core
+uv sync --locked
+uv run --locked athlete-cv --help
+uv run --locked pytest
+uv run --locked ruff check .
+uv run --locked ruff format --check .
+```
 
-### Team
+Install FFmpeg for video preprocessing. Check the installation with `ffmpeg -version` and `ffprobe -version`.
+
+Git ignores the root `data/`, `runs/`, and `models/` directories. Keep athlete footage and participant records in approved restricted storage.
+
+## Team
 
 - [Vivaan Sinha](https://www.linkedin.com/) - Project Manager
 - [Usman Tahir](https://www.linkedin.com/in/usmantahir2023/) - Tech Lead
