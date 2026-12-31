@@ -18,6 +18,7 @@ build/
 
 # Generated analysis artifacts
 outputs/
+/runs/
 
 # OS files
 .DS_Store
@@ -30,10 +31,12 @@ Thumbs.db
 htmlcov/
 
 # Local video data
+/data/
 data/raw/
 data/processed/
 
 # Downloaded model weights
+/models/
 *.pt
 *.onnx
 *.task
